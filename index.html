@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Imágenes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-serif relative bg-cover bg-center bg-no-repeat h-screen" style="background-image: url('img/fondoWeb.jpg');">    
+    <header>
+          <div  class="flex items-center justify-center mt-0 mb-1">
+            <h1 class="text-3xl bg-gradient-to-r from-teal-400 via-blue-500 to-purple-600 bg-clip-text text-transparent" >
+                Generador de Imágenes</h1>
+            <img src="img/logoIA.png" class="w-24 h-24 mr-4" >
+        </div> 
+    </header>
+    <main class="flex flex-col justify-center items-center flex-grow mt-8">
+        <!-- Formulario para que el usuario ingrese el prompt -->
+    <div class="translate-x-[-30px] flex flex-col justify-center items-center  mt-4">
+        <form id="imageForm" class="text-white ">
+            <label class="flex flex-col flex-grow mb-1" for="userPrompt">Descripción para la imagen:</label><br>
+            <textarea class="bg-gray-900 w-full resize-none" id="userPrompt" rows="2" cols="70" placeholder="Escribe aquí..."></textarea><br><br>
+            <button class="bg-gray-900 px-4 py-2 rounded-md hover:bg-blue-600" type="submit">Generar Imagen</button>
+        </form>
+    </div>  
+
+    <!-- Contenedor para mostrar la imagen generada -->
+        <div id="imageContainer" class="justify-center mt-4 w-128 h-64 overflow-hidden"></div>
+        <script src="script.js"></script>    
+    </main> 
+                
+</body>
+</html>
